@@ -1,5 +1,5 @@
 import React from 'react';
-import { Typography, Box } from '@mui/material';
+import { Box } from '@mui/material';
 
 export const parseMessageContent = (content) => {
   if (!content) return content;
@@ -237,10 +237,12 @@ export const getFileType = (mimetype) => {
   return 'file';
 };
 
-export default {
+const messageUtils = {
   parseMessageContent,
   formatTimestamp,
   formatMentions,
   formatFileSize,
   getFileType
 };
+
+export default messageUtils;
